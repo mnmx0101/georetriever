@@ -1,6 +1,6 @@
 # Geospatial Data Retrieval
 
-This repository contains a reproducible notebook for retrieving administrative boundary data, building grid geometries, and extracting geospatial indicators from Google Earth Engine.
+This repository contains a reproducible notebook for retrieving administrative boundary data and extracting geospatial indicators from Google Earth Engine.
 
 ## Files
 
@@ -55,6 +55,24 @@ export N_CORES=4
 # Windows PowerShell
 $env:N_CORES="4"
 ```
+
+## Retrievable Indicators & Datasets
+
+The code in `retrieve_geospatial_data.ipynb` supports extracting the following geospatial datasets and indicators:
+
+### 1. Administrative Boundaries
+- **FAO GAUL Boundaries**: Administrative levels 1, 2, and 3 (`FAO/GAUL/2015/level1`, `level2`, `level3`).
+- **geoBoundaries Polygons**: Open administrative boundaries fetched via geoBoundaries API.
+
+### 2. Earth Engine Environmental & Climate Indicators
+- **Vegetation Indices (MODIS)**:
+  - `MODIS/061/MOD13A3` selecting `NDVI` (Normalized Difference Vegetation Index) & `EVI` (Enhanced Vegetation Index), scale factor `0.0001`
+- **Drought Index (CSIC SPEI)**:
+  - `CSIC/SPEI/2_11` selecting `SPEI_03_month` (3-Month Standardized Precipitation-Evapotranspiration Index)
+- **Precipitation / Rainfall / Flood (CHIRPS)**:
+  - `UCSB-CHG/CHIRPS/DAILY` selecting `precipitation` (Daily precipitation in mm)
+- **Land Surface Temperature (MODIS)**:
+  - `MODIS/061/MOD11A1` selecting `LST_Day_1km` (Daytime Land Surface Temperature, converted to Celsius: `LST * 0.02 - 273.15`)
 
 ## Expected Outputs
 
