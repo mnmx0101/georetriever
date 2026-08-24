@@ -1,0 +1,19 @@
+name: georetrieve
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - earthengine-api
+  - geemap
+  - geopandas
+  - pandas
+  - shapely
+  - requests
+  - pycountry
+  - tqdm
+  - matplotlib
+  - numpy
+  - jupyterlab
+  - notebook
+  - ipykernel
+  - pip
